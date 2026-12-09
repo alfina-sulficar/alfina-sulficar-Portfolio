@@ -1,0 +1,301 @@
+
+ïç<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alfina Sulficar | Power Platform &amp; Dynamics 365 Consultant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f8fb;--surface:#ffffff;--ink:#12172b;--muted:#556079;--line:#e3e7f0;
+  --accent:#4f46e5;--accent2:#0ea5a4;--chip:#eef0ff;--chip-ink:#3730a3;--hero:#12172b;--hero-ink:#ffffff;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1020;--surface:#151a2e;--ink:#eef1fb;--muted:#a3adc7;--line:#252c47;
+    --accent:#8b83ff;--accent2:#2dd4bf;--chip:#1f2547;--chip-ink:#c4c0ff;--hero:#0a0d1a;--hero-ink:#ffffff;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0c1020;--surface:#151a2e;--ink:#eef1fb;--muted:#a3adc7;--line:#252c47;
+  --accent:#8b83ff;--accent2:#2dd4bf;--chip:#1f2547;--chip-ink:#c4c0ff;--hero:#0a0d1a;--hero-ink:#ffffff;color-scheme:dark;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.mono{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;font-weight:800;font-size:15px;box-shadow:0 4px 14px rgba(79,70,229,.35)}
+.who{display:flex;flex-direction:column;line-height:1.15}
+.who b{font-size:16px;font-weight:800}
+.who small{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.links{display:flex;gap:18px;font-size:14px;font-weight:600;overflow-x:auto;white-space:nowrap}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--accent)}
+.hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,var(--accent) 0%,transparent 68%);opacity:.45}
+.hero .wrap{padding-top:84px;padding-bottom:84px;position:relative;z-index:1}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin-bottom:14px}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.04;margin:0 0 14px;font-weight:800;letter-spacing:-.02em}
+.role{font-size:clamp(18px,2.6vw,24px);font-weight:600;opacity:.92;margin:0 0 18px}
+.lead{max-width:680px;font-size:17px;opacity:.82;margin:0 0 30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;border:1.5px solid rgba(255,255,255,.35);color:#fff}
+.btn.primary{background:var(--accent2);border-color:var(--accent2);color:#06231f}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:-40px;position:relative;z-index:2}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:18px 20px;box-shadow:0 8px 24px rgba(10,13,26,.08)}
+.stat b{display:block;font-size:30px;font-weight:800;color:var(--accent);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted);font-weight:500}
+section{padding:68px 0 0}
+h2{font-size:clamp(26px,4vw,34px);margin:0 0 8px;font-weight:800;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 28px;max-width:640px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px}
+.timeline{display:grid;gap:18px}
+.job{display:grid;grid-template-columns:200px 1fr;gap:24px}
+.job .when{color:var(--muted);font-size:14px;font-weight:600}
+.job .when strong{display:block;color:var(--ink);font-size:16px;margin-bottom:2px}
+.job h3{margin:0;font-size:20px}
+.job .proj{color:var(--accent);font-weight:700;font-size:14px;margin:2px 0 12px}
+.job ul{margin:0;padding-left:20px;color:var(--muted)}
+.job li{margin:0 0 9px}
+.job li::marker{color:var(--accent2)}
+.tag{display:inline-block;background:var(--chip);color:var(--chip-ink);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.grid h3{margin:0 0 12px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--chip);color:var(--chip-ink);padding:6px 13px;border-radius:999px;font-size:13.5px;font-weight:600}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.cert{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px}
+.badge{flex:none;width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;font-weight:800;font-size:12px;text-align:center;line-height:1.1}
+.cert b{display:block;font-size:15px}
+.cert span{color:var(--muted);font-size:13.5px}
+.award{display:flex;gap:16px;align-items:center}
+.award .star{font-size:34px}
+footer{margin-top:84px;border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:720px){
+  .job{grid-template-columns:1fr;gap:10px}
+  .hero .wrap{padding-top:60px;padding-bottom:70px}
+  .links{gap:14px}
+  .who small{display:none}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top"><span class="mono">AS</span><span class="who"><b>Alfina Sulficar</b><small>Dynamics 365 &amp; Power Platform</small></span></a>
+  <div class="links"><a href="#experience">Experience</a><a href="#achievements">Impact</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#awards">Awards</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <span class="eyebrow">Dynamics 365 CRM ¬∑ Power Platform ¬∑ Copilot Studio</span>
+  <h1>Alfina Sulficar</h1>
+  <p class="role">Techno-Functional Consultant</p>
+  <p class="lead">Microsoft Dynamics 365 CRM techno-functional consultant with 5+ years of experience in CRM configuration, customization, support and Power Platform delivery, plus hands-on Copilot Studio agents, for enterprise teams.</p>
+  <div class="cta"><a class="btn primary" href="#experience">View my work</a><a class="btn" href="#contact">Contact me</a></div>
+</div></header>
+
+<main class="wrap">
+  <div class="stats">
+    <div class="stat"><b>5+</b><span>Years in Power Platform</span></div>
+    <div class="stat"><b>5</b><span>Microsoft certifications</span></div>
+    <div class="stat"><b>2√ó</b><span>Infosys RISE INSTA Award</span></div>
+    <div class="stat"><b>Coca-Cola</b><span>Enterprise client account</span></div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="sub">I turn business requirements into scalable technical solutions, from requirement workshops and design through UAT, deployment and release.</p>
+    <div class="card"><p style="margin:0;color:var(--muted)">I have a strong understanding of solution architecture, design standards, governance and platform administration for Power Platform and related Microsoft technologies in enterprise environments. I‚Äôm comfortable with low-code and no-code solutions, especially around AI and automation, and I enjoy client engagement, requirement gathering and leading cross-functional teams to deliver high-impact automation projects on time.</p></div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <p class="sub">Five years at Infosys across Dynamics 365 CRM development, production support and Power Platform delivery.</p>
+    <div class="timeline">
+      <article class="card job">
+        <div class="when"><strong>Infosys</strong>Sept 2021 ‚Äì Sept 2026</div>
+        <div>
+          <h3>Techno-Functional Consultant <span class="tag">MS Dynamics + Power Platform</span></h3>
+          <div class="proj">Project: Coca-Cola</div>
+          <ul>
+            <li>Analyzed functional and business requirements and translated them into scalable Dynamics 365 CRM solutions.</li>
+            <li>Designed and maintained entities, relationships, forms, views and dashboards, with Dataverse data models, validation rules and access controls.</li>
+            <li>Extended the platform with plugins, workflows, business rules, Business Process Flows and JavaScript web resources to automate business operations.</li>
+            <li>Managed solution deployments, testing and environment migrations across Development, QA and Production using Azure DevOps, including release pipeline administration.</li>
+            <li>Delivered low-code apps, automation, customer portals and dashboards with Power Apps, Power Automate, Power Pages and Power BI.</li>
+            <li>Designed, configured and deployed Copilot Studio agents end to end, integrated with Teams, Outlook, SharePoint and Dataverse. The chatbots give real-time ticket status, escalate to live agents and surface knowledge articles across business units.</li>
+            <li>Ran functional testing and UAT, wrote functional specifications and technical documentation, and handed over knowledge-transfer material.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="card job">
+        <div class="when"><strong>Infosys</strong>Earlier project</div>
+        <div>
+          <h3>Support Engineer, MS Dynamics CRM <span class="tag">+ Power Platform Developer</span></h3>
+          <div class="proj">Project: BIGKO</div>
+          <ul>
+            <li>Handled a high volume of customer inquiries and support requests in Dynamics 365 CRM, resolving issues quickly with strong analytical skills.</li>
+            <li>Identified system issues, performed root cause analysis and delivered timely fixes to keep the application stable and performing.</li>
+            <li>Contributed to project testing, deployment and post-release support, working with cross-functional teams to troubleshoot and enhance CRM applications.</li>
+            <li>As a Power Platform developer, gathered requirements and built workflow automation with Power Automate, plus Power Apps (canvas and model-driven), Power BI and Power Pages, with attention to governance and platform administration.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h2>Key project achievements</h2>
+    <p class="sub">Selected outcomes on the Coca-Cola Dynamics 365 CRM programme.</p>
+    <div class="grid">
+      <div class="card"><h3>Automated user provisioning</h3><p style="margin:0;color:var(--muted)">Automated Dynamics 365 onboarding and deactivation, covering licenses, Active Directory groups, business units, teams and agent preferences, which cut manual effort.</p></div>
+      <div class="card"><h3>Power Automate optimization</h3><p style="margin:0;color:var(--muted)">Used trigger conditions, conditional logic and iterative processing to reduce unnecessary runs and failures and make notifications more reliable.</p></div>
+      <div class="card"><h3>Approval &amp; notification automation</h3><p style="margin:0;color:var(--muted)">Added approver comments, cancellation logic and dynamic recipients based on agent preferences and team membership, improving traceability.</p></div>
+      <div class="card"><h3>P2P Service Desk dashboard</h3><p style="margin:0;color:var(--muted)">Built a Dynamics 365 dashboard to monitor active cases, unpicked team cases, pending tasks, case emails and escalations.</p></div>
+      <div class="card"><h3>Production defect resolution</h3><p style="margin:0;color:var(--muted)">Fixed issues with task permissions, approval cancellations, notifications and Customer Voice surveys through root-cause analysis, improving SLA compliance.</p></div>
+      <div class="card"><h3>Service recovery leadership</h3><p style="margin:0;color:var(--muted)">Led stabilization efforts on recurring issues with corrective and preventive actions, reducing escalations and improving SLA adherence.</p></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <p class="sub">A mix of low-code platform depth and hands-on development.</p>
+    <div class="grid">
+      <div class="card"><h3>Power Platform</h3><div class="chips"><span class="chip">Power Apps (Model-driven)</span><span class="chip">Power Apps (Canvas)</span><span class="chip">Power Automate</span><span class="chip">Power Pages</span><span class="chip">Power BI</span><span class="chip">Dataverse</span></div></div>
+      <div class="card"><h3>AI &amp; Copilots</h3><div class="chips"><span class="chip">Copilot Studio</span><span class="chip">Custom agents</span><span class="chip">AI chatbots</span><span class="chip">Azure AI</span></div></div>
+      <div class="card"><h3>Microsoft Dynamics 365 CRM</h3><div class="chips"><span class="chip">Customer Service</span><span class="chip">Sales</span><span class="chip">OOB configuration</span><span class="chip">Plugins &amp; workflows</span><span class="chip">Business rules &amp; BPFs</span><span class="chip">Security &amp; access controls</span></div></div>
+      <div class="card"><h3>Development &amp; Azure</h3><div class="chips"><span class="chip">C# plugins</span><span class="chip">JavaScript web resources</span><span class="chip">PCF controls</span><span class="chip">Azure Functions</span><span class="chip">XRMToolBox</span></div></div>
+      <div class="card"><h3>Delivery &amp; ALM</h3><div class="chips"><span class="chip">Azure DevOps</span><span class="chip">Sprints</span><span class="chip">Deployments</span><span class="chip">Testing &amp; UAT</span><span class="chip">Environment migrations</span></div></div>
+      <div class="card"><h3>Consulting &amp; support</h3><div class="chips"><span class="chip">Root cause analysis</span><span class="chip">Production support</span><span class="chip">Requirement gathering</span><span class="chip">Demos &amp; workshops</span><span class="chip">User story refinement</span><span class="chip">Client engagement</span></div></div>
+    </div>
+  </section>
+
+  <section id="certs">
+    <h2>Certifications</h2>
+    <p class="sub">Microsoft certifications across Power Platform, Dynamics 365 and Azure AI, plus Infosys Lex courses on Copilot Studio and generative AI.</p>
+    <div class="certs">
+      <div class="cert"><div class="badge">PL-900</div><div><b>Power Platform Fundamentals</b><span>Microsoft</span></div></div>
+      <div class="cert"><div class="badge">MB-910</div><div><b>Dynamics 365 Fundamentals (CRM)</b><span>Microsoft</span></div></div>
+      <div class="cert"><div class="badge">MB-210</div><div><b>Dynamics 365 for Sales</b><span>Microsoft</span></div></div>
+      <div class="cert"><div class="badge">MB-230</div><div><b>Dynamics 365 Customer Service</b><span>Microsoft</span></div></div>
+      <div class="cert"><div class="badge">AI-102</div><div><b>Designing &amp; Implementing a Microsoft Azure AI Solution</b><span>Microsoft</span></div></div>
+      <div class="cert"><div class="badge">Lex</div><div><b>Creating Agents using Microsoft Copilot Studio</b><span>Infosys Lex</span></div></div>
+      <div class="cert"><div class="badge">Lex</div><div><b>Microsoft Copilot Studio Essentials</b><span>Infosys Lex</span></div></div>
+      <div class="cert"><div class="badge">Lex</div><div><b>Generative AI Landscape</b><span>Infosys Lex</span></div></div>
+    </div>
+  </section>
+
+  <section id="awards">
+    <h2>Awards &amp; achievements</h2>
+    <p class="sub">Recognized for performance and contribution within the team.</p>
+    <div class="card award"><div class="star" aria-hidden="true">üèÜ</div><div><b>Infosys RISE INSTA Award</b><div style="color:var(--muted)">Received in June 2024 and again in May 2026 for exceptional performance and contributions within the team. Part of Infosys‚Äô peer-to-peer recognition program, for consistent high-quality work.</div></div></div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p class="sub">&nbsp;</p>
+    <div class="card"><b>Bachelor of Technology, Computer Science Engineering</b><div style="color:var(--muted)">College of Engineering Attingal, Kerala ¬∑ 2017 ‚Äì 2021 ¬∑ CGPA 7.41</div></div>
+  </section>
+<section id="contact">
+    <h2>Get in touch</h2>
+    <p class="sub">Open to Dynamics 365 CRM and Power Platform opportunities in the UAE.</p>
+    <div class="grid">
+      <a class="card" href="mailto:alfinasulficar@gmail.com" style="text-decoration:none"><h3>Email</h3><div style="color:var(--accent);font-weight:700;word-break:break-all">alfinasulficar@gmail.com</div></a>
+      <a class="card" href="tel:+971506106757" style="text-decoration:none"><h3>Phone</h3><div style="color:var(--accent);font-weight:700">+971 50 610 6757</div></a>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>¬© Alfina Sulficar</span><span>Open to Dynamics 365 and Power Platform roles in the UAE</span></div></footer>
+</body>
+</html>
+√]© 
+#*-0Ig|ÄÜê© ÀÃ“Îåç°ßÕ“‰ïπ–‰™∑ƒ‡˙àï¨Â˚û¬‚˙à∫“¯©ƒÿ·Å	ó	¥	ø	—	Ê	Ä
+ç
+™
+æ
+…
+÷
+á°±øÂˇßÈıÖìù¡”€Ë˜ˇÜáäçêòæ˛ÑÑêòû¶Æ ––’⁄ÓÇñ™≠≠≤∏¿–””ÿﬁÊÎ˛Åèóö†¶¨≤∏æƒ« Õ“‡„Ò˘¸Çàéîóöù†££®Æ∂ª—Á˝ì©ø¬≈≈ –ÿ›£Ÿü›õ·‰ÁÁÏÚ˙ˇ°√Âá©ÀÌèíïïö†®Œ——÷‹‰˙˝ÇàêïØ…Ãœ““ÏÔÚü     W EGL : ns~   !&''./677>?EFFM
+$%+,,34>??FGMNNUV`aah#$';<=?@AOPSjklno  !" !		"#())01899@AGHHO&'-..56@AAHIOPPWXbccjkw|   !&''./677>?EFFM
+$%+,,34>??FGMNNUV`aahiuz   4568:<>@ABQX   !"#(),-234?@S]klv}Ééèöõûüµ¡  $%,-/13 /01345<=?@JKT\]`aegijvwxáàåçèëíì†°¢´ÆØµ∂  &',-/56<=@TUVXYZdehimnovwy 	
+")*9GHNOQSTWXZ\ %&)*,./>CDHM *+-/07<=HOPZ[jknqrryzzÅÇÉàââçéôöùûß®™¨≠∑∏∫ªæ¿√«» ÀÕŒ—“’÷  '(348 !"% 
+'(+,:;>@AOYZ_`cdlm &')+,78;<FKLW^ 	#$'(/0 	!" "#&'123;DEMT  )*/0467:;?ABGHKMNTUXZ[hiklmwxáéèíìõùûü¨ÆØ∞±∏πº +,.019BCJKL 	'(*,-89<=KLOQR`jkpqtu~Äçéêí  !"-.239:<>@BCNORSabfh  !#%&'2367>?BCIJLNPR  "$%,-0178:<>@ $) !"$')+,9:=?@KLOPYZ\^_nstz{~áãåèêìîóòõúù¢££ß %&'3478ABCHIIP )*09:@ADFGHJKLMPQSUV`adfgoxyÄÅÇ  &'(145;<=JKMOPWXZ]_ablmopsux|}ÄÇÉÖÜâä  "$%0145:;>?GHITUX 
+ #$+,-89<   !"()+-.01<=@AOPTV 
+!#%'(1257  &'(145;<=JKMOPWXZ\ 	
+ '(+./12568: 
+'(*,-89<  %&)*/01:;=?@MNOQ  
+*+./89;=>DEFIKMO  "#(),-45  	#$ $%()/0167:;EFGPQSUVabefmnortvwÑÖàäãñóòöõ©∞ ()/89?@CEFGIJKLOPRT 	"#%' "#&'(* "#&'123:;<?ACDQRUWXabfhitux )*09:@ADFGHJKLMPQSU '23=>ABKLMSTU^abhijwxz|}ÑÖáâ "#%'(568:;BGHSZ[efuvy|}ÄÅâäãéèòôöõ†°°•¶±≤µ∂ø¿¬ƒ≈œ÷◊‚„Ê  "$ 
+'(,. (/  !"#,/0678?@BEGIKLQRUV]^_hikm )78AFGJKMO  !$%')	-.02	     
+$+0359:;@GKLMN^`abchäåëíîòôõú*5789:<BPWYZ[\^dlsuvwxzÄáñòôöõù£´≤¥µ∂∑πø ‘÷◊ÿŸ€·ÍÚÙıˆ¯˚  #*/JLP.01ÍÏÌ*0<IKLMNPW\bkvxyz|  	 $<>BCEH	#<>BCEH	 $=?CDFI	"$%&'+EGKLNQùü†	 <ÂÁËÈÎÓ}Ä		!)+1GIL	
++,18<Y[_`bd
+.03
+{}ü°££•ßµ∑πèëìÜàäôõù
+
+	!)+1ACF	
+016=A\^bceg
+*,/
+ùü°ëìï¶®™ˆ¯˙
+
+	 "$QST	79;<=?Fbàäãåéë79;<=?FbÙˆ˜¯˙˝BDFGHJQm¯˙˚¸˛Å68:;<>Ea⁄‹›ﬁ‡„8:<=>@GcˇÅÇÉÖà79;<=?FbÍÏÌÓÛ	MOP	*,./04;ABCHOTnptuv{Çáõù°¢£®Ø¥√≈… À–◊‹ËÍÓÔı¸Åäåêëíóû£≠Ø≥¥∂π∫ºø-/1237>DEFKRWfhlmnszçèìîïö°¶≤¥∏π∫ø∆À‘÷⁄€›‡·„Ê68:;<@GMNOT[`qswxy~Öäêíñóòù§©ªΩ¡¬√»œ‘ÏÓÚÛÙ˘ÄÖü°•¶ß¨≥∏◊Ÿ›ﬁ‡„‰ÊÈ35789=DJKLQX]hjnopu|Åöú†°¢ßÆ≥¿¬∆«»Õ‘ŸÈÎÔÒˆ˝Ççèìîñôöúü.02348?EFGLSXegklmry~Üàåçéìöü´≠±≤≥∏øƒ÷ÿ‹›ﬁ„ÍÔÜàåçèíìïò4689:>EKLMRY^rtxyzÜãû†§•¶´≤∑Õœ”‘’⁄·Ê¸˛ÇÉÑâêï´≠±≤≥∏øƒ÷ÿ‹›ﬂ‚„ÂË	õùû	$*13678;<=>Z\]^_cmostvyz|$*13678;<=>^`abcgqswxz}~ÄÉ$*13678;<=>UWXYZ^hjnoqtuwz$*13678;<=>\^_`aeoquvx{|~Å$*13678;<=>y{|}~Çåéíìïòôõû$*.034589:;jlmnosÅÖÜàãåéë$*.034589:;_abcdhtvz{}ÄÅÉÜ$*.034589:;SUVWX\hjnoqtuwz	!#%OQR	!(.;@CEHIJMNOPiklmnryåÃŒ—“‘◊ÿ⁄›	MOPQRV]p≤¥∑∏∫Ω 	XZ[		=DYZ[]ceghimt≠∆»ÀÃŒœ	/6KLMOUWYZ[_fäõù†°£§	  	13789=vx|}ÇÉÖã  "º
+
+VXGLM	9;
+lq} !&'.(/67>8?EFMGN
+$%+,3-4>?F@GMNUOV`ahbi#$'(<??@AOPSTknnop"#!"	
+"#()0*189@:AGHOIP& '-.5/6@AHBIOPWQXbcjdkwx} !&'.(/67>8?EFMGN
+$%+,3-4>?F@GMNUOV`ahbiuv{ !5889;@@ABQRY!"#(),-234?@ST^lvw~Ñèöõûüµ∂¬%,-.33403345<=?@JKTU]`aefjjkwxáàåçëëíì†°§§ÆØµ∂∑ !',-.06<=@AUXXYZdehimnovwyz	
+"#*9:HNOSSTWX\\]&)*../>?DHIN*+//078=HIPZ[jkqqryszÅ{ÇÉàâçäéôöùûß®¨¨≠∑∏πΩΩ¬¬«» ÀÕŒ—“’÷◊ !(3489!"%&
+'(+,:;@@AOPZ_`cdlmn&'++,78;<FGLWX_	#$'(/01	!"#"#&'123;<EMNU !*/0667:;AABGHMMNTUZZ[hillmwxáàèíìõúüü†ØØ∞±∏πºΩ+,0019:CJKLM	'(,,-89<=KLQQR`akpqtu~Äçéííì  !"-.239:;=BBCNORSabhhi  !%%&'2367>?BCIJKMRRS $$%,-01789;@@A$%*!"&&++,9:??@KLOPYZ^^_notz{ÄÄãåèêìîóòõúù¢£ß§®%&'3478ABCHIPJQ)*01:@AFFGJJKLMPQUUV`affgopyÄÅÇÉ &'**45;<=JKOOPWX\\aablmnrrww|}ÄÇÉÖÜâäã $$%0145:;>?GHITUXY
+ #$+,-89<=  !"()*,001<=@AOPVVW
+ "''(12778 &'**45;<=JKOOPWX\\]	
+ '(--11256::;
+'(,,-89<=
+ %&)*/01:;??@MNQQR 
+*+./89==>DEHHJOOP""#(),-456	#$%$%()/0167:;EFGPQUUVabefmnqqvvwÑÖääãñóööõ©™±()/09?@EEFIIJKLOPTTU	"#''(#&'**+"#&'123:;>>CCDQRWWXabhhituxy)*01:@AFFGJJKLMPQUUV'(3=>ABKLMSTWWabhijwx||}ÑÖââä"#''(56::;BCHST[efuv||}ÄÅâäãéèòôöõ†°•¢¶±≤µ∂ø¿ƒƒ≈œ–◊‚„ÊÁ $$%
+'(../()0!"%%/0678?@DDFKKLQRUV]^_himmn)*8ABGJKOOP  !$%))*	-.223		
+#)/159:;?EJLMNO`abchiåëíîòôõúù)+789:;@OQYZ[\]bkmuvwxy~Üàòôöõú°™¨¥µ∂∑∏Ω…À÷◊ÿŸ⁄ﬂÈÎÙıˆ¯˚¸"(.0LPQ
+012
+ÏÌÓ(.;=KLMNOUZ`jlxyz|Ä $%>BCEHI#$>BCEHI $%?CDFIJ$%&'+,GKLNQR
+ü†°;=ÁËÈÎÓÔ
+ÄÅ 	!"+12ILM	,06;=[_`bde034}Ä°£§•ß®∑π∫ëìîàäãõùû
+ 	!"+12CFG	15;@B^bcegh,/0ü°¢ìïñ®™´¯˙˚
+	
+
+"$%STU
+9;<=>Dacäãåéëí
+9;<=>Dacˆ˜¯˙˝˛
+DFGHIOln˙˚¸˛ÅÇ
+8:;<=C`b‹›ﬁ‡„‰
+:<=>?EbdÅÇÉÖàâ
+9;<=>DacÏÌÓÛÙ	
+
+OPQ
+,./039@BCGMSUptuvzÄÜàù°¢£ß≠≥µ≈… Àœ’€›ÍÓÔÙ˙ÄÇåêëíñú¢§Ø≥¥∂π∫ºø¿
+/1236<CEFJPVXhlmnrx~Äèìîïôü•ß¥∏π∫æƒ Ã÷⁄€›‡·„ÊÁ
+8:;<?ELNOSY_aswxy}Éâãíñóòú¢®™Ω¡¬√«Õ”’ÓÚÛÙ¯˛ÑÜ°•¶ß´±∑πŸ›ﬁ‡„‰ÊÈÍ
+5789<BIKLPV\^jnoptzÄÇú†°¢¶¨≤¥¬∆«»Ã“ÿ⁄ÎÔÒı˚ÅÉèìîñôöúü†
+02347=DFGKQWYgklmqw}àåçéíòû†≠±≤≥∑Ω√≈ÿ‹›ﬁ‚ËÓàåçèíìïòô
+689:=CJLMQW]_txyz~Ñäå†§•¶™∞∂∏œ”‘’ŸﬂÂÁ˛ÇÉÑàéîñ≠±≤≥∑Ω√≈ÿ‹›ﬂ‚„ÂËÈ	
+
+ùûü
+")+3678;<=>?\]^_cdostvyz|Ä
+")+3678;<=>?`abcghswxz}~ÄÉÑ
+")+3678;<=>?WXYZ^_jnoqtuwz{
+")+3678;<=>?^_`aefquvx{|~ÅÇ
+")+3678;<=>?{|}~ÇÉéíìïòôõûü
+")+034589:;<lmnostÅÖÜàãåéëí
+")+034589:;<abcdhivz{}ÄÅÉÜá
+")+034589:;<UVWX\]jnoqtuwz{	
+
+#%&QRS &,9?AEHIJMNOPQklmnqwãçŒ—“‘◊ÿ⁄›ﬁ
+OPQRU[oq¥∑∏∫ΩæZ[\;BXZ[]^eghilr¨Æ»ÀÃŒœ–-4JLMOPWYZ[^dâãù†°£§•	
+	 3789=>x|}ÇÉÖãå*Ú                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      2pl-c12pl-kos2pl-ent2pl-s2pl-pds2pl-en2pl-smi2pl-k2pl-s1
