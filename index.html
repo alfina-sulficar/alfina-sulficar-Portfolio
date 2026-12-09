@@ -31,11 +31,8 @@ a{color:inherit}
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
-.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
-.mono{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;font-weight:800;font-size:15px;box-shadow:0 4px 14px rgba(79,70,229,.35)}
-.who{display:flex;flex-direction:column;line-height:1.15}
-.who b{font-size:16px;font-weight:800}
-.who small{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.logo{font-weight:800;letter-spacing:.02em;text-decoration:none}
+.logo span{color:var(--accent)}
 .links{display:flex;gap:18px;font-size:14px;font-weight:600;overflow-x:auto;white-space:nowrap}
 .links a{text-decoration:none;color:var(--muted)}
 .links a:hover{color:var(--accent)}
@@ -84,13 +81,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   .job{grid-template-columns:1fr;gap:10px}
   .hero .wrap{padding-top:60px;padding-bottom:70px}
   .links{gap:14px}
-  .who small{display:none}
 }
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><span class="mono">AS</span><span class="who"><b>Alfina Sulficar</b><small>Dynamics 365 &amp; Power Platform</small></span></a>
+  <a class="logo" href="#top">ALFINA<span>.</span></a>
   <div class="links"><a href="#experience">Experience</a><a href="#achievements">Impact</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#awards">Awards</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
 </div></nav>
 
@@ -99,7 +95,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
   <h1>Alfina Sulficar</h1>
   <p class="role">Techno-Functional Consultant</p>
   <p class="lead">Microsoft Dynamics 365 CRM techno-functional consultant with 5+ years of experience in CRM configuration, customization, support and Power Platform delivery, plus hands-on Copilot Studio agents, for enterprise teams.</p>
-  <div class="cta"><a class="btn primary" href="#experience">View my work</a><a class="btn" href="#contact">Contact me</a></div>
+  <div class="cta"><a class="btn primary" href="#experience">View my work</a><a class="btn" href="#contact">Contact me</a><a class="btn" href="resume/Alfina_Sulficar_Resume.pdf" download="Alfina_Sulficar_Resume.pdf">Download resume</a></div>
 </div></header>
 
 <main class="wrap">
@@ -180,7 +176,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
   <section id="certs">
     <h2>Certifications</h2>
-    <p class="sub">Microsoft certifications across Power Platform, Dynamics 365 and Azure AI, plus Infosys Lex courses on Copilot Studio and generative AI.</p>
+    <p class="sub">Microsoft certifications across Power Platform, Dynamics 365 and Azure AI, plus Infosys Lex courses on Copilot Studio and generative AI, and the Dubai Future Foundation’s One Million Prompters programme.</p>
     <div class="certs">
       <div class="cert"><div class="badge">PL-900</div><div><b>Power Platform Fundamentals</b><span>Microsoft</span></div></div>
       <div class="cert"><div class="badge">MB-910</div><div><b>Dynamics 365 Fundamentals (CRM)</b><span>Microsoft</span></div></div>
@@ -190,6 +186,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
       <div class="cert"><div class="badge">Lex</div><div><b>Creating Agents using Microsoft Copilot Studio</b><span>Infosys Lex</span></div></div>
       <div class="cert"><div class="badge">Lex</div><div><b>Microsoft Copilot Studio Essentials</b><span>Infosys Lex</span></div></div>
       <div class="cert"><div class="badge">Lex</div><div><b>Generative AI Landscape</b><span>Infosys Lex</span></div></div>
+      <div class="cert"><div class="badge">DFF</div><div><b>One Million Prompters</b><span>Dubai Future Foundation</span></div></div>
     </div>
   </section>
 
@@ -210,6 +207,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
     <div class="grid">
       <a class="card" href="mailto:alfinasulficar@gmail.com" style="text-decoration:none"><h3>Email</h3><div style="color:var(--accent);font-weight:700;word-break:break-all">alfinasulficar@gmail.com</div></a>
       <a class="card" href="tel:+971506106757" style="text-decoration:none"><h3>Phone</h3><div style="color:var(--accent);font-weight:700">+971 50 610 6757</div></a>
+      <a class="card" href="https://www.linkedin.com/in/alfina-sulficar-76bbaa157/" target="_blank" rel="noopener noreferrer" style="text-decoration:none"><h3>LinkedIn</h3><div style="color:var(--accent);font-weight:700;word-break:break-all">linkedin.com/in/alfina-sulficar</div></a>
+      <a class="card" href="resume/Alfina_Sulficar_Resume.pdf" download="Alfina_Sulficar_Resume.pdf" style="text-decoration:none"><h3>Resume</h3><div style="color:var(--accent);font-weight:700">Download PDF</div></a>
     </div>
   </section>
 </main>
